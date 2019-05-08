@@ -1,0 +1,19 @@
+
+# Welcome to the GalleryMatch wiki!
+In this wiki im going to documentate all my research,
+and findings for the progression of the datingapp called "GalleryMatch"
+
+## Alright Cool, but what is Gallery Match?
+GalleryMatch is a serious dating app for people with a passion for art. The main audience is 35+ years old and want to meet people to date and visit art galleries. It's a project made for a Tech course at the School for applied sciences in Amsterdam.
+
+### The index of this wiki
+1. Research: comparing different datingsites.
+2. Styling
+3. Wireframes
+4. Testing
+
+
+
+***
+
+> Keep an eye out, more comming soon!
