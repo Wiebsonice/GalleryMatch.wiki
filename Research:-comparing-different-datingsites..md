@@ -1,5 +1,5 @@
 # Comparing different datingsites.
-To get a good overview of all the different datingsites on the market, we decided to do some research with all the people in the class. We investigated multiple datingwebsites. All dating websites where devided into 2 groups. The 2 groups we decided to arrange the datingwebsites under are: "Best & Less good".
+To get a good overview of all the different datingsites on the market, we decided to do some research with all the people in the class. We investigated multiple datingwebsites. All dating websites where divided into 2 groups. The 2 groups we decided to arrange the datingwebsites under are: "Best & Less good".
 
 We looked at out first impressions, concepts and prizing. This research was used to get a base for the concepts used in this website.
 
@@ -11,6 +11,8 @@ We looked at out first impressions, concepts and prizing. This research was used
 | Parship       | Victoriamilan |
 | OKcupid       | Alleenstaandevaders.nl|
 
+
+## Best Websites
 ### e-matching
 * Super specific matching.
 * Prices: Between 11 and 19,95 euro's per month.
@@ -34,4 +36,31 @@ We looked at out first impressions, concepts and prizing. This research was used
 
 ### OKcupid
 * Reliable due to a authentication check.
-* Matching based of a questionairy
+* Matching based of a questionnaire.
+* Pricing: Premium service is between 5 and 20 euros each month. Or a temporary boost for 2 euros.
+
+## Less Good
+### Ourtime
+* Its basically like Lexa but branded towards elderly people.
+* There is a check/questionaire but its quite limited.
+* Pricing: free without chat, 30 euro's each month with chat.
+
+### Innercirlce
+* No open registration, only via invites of active members.
+* Photo's are getting checked on authenticity.
+* Real life events are getting hosted.
+* Prices: 30-35 euro's each month.
+
+### Tinder
+* Aimed at quick interaction, based on swiping.
+* Matching is mainly about looks.
+* Pricing: Free, but limited swipes each day. For tinder gold you'll pay 10euro's each mont if you're younger than 30, if you're older you'd pay 20euro's each month.
+
+### VictoriaMilan
+* Aimed on affaires.
+* Anonymity is the highest prio on the website.
+* Pricing: 40 euro's each month
+
+### Alleenstaandevaders.nl
+* They ask for really detailled information about you, for example the lenght of your hair.
+* Pricing: 10 euro's per month
