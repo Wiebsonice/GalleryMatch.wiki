@@ -8,9 +8,11 @@ GalleryMatch is a serious dating app for people with a passion for art. The main
 
 ### The index of this wiki
 1. Research: comparing different datingsites.
-2. Styling
-3. Wireframes
-4. Testing
+2. Concepting: why did i pick this concept?
+3. Styling
+4. Jobstories and features
+5. Wireframes
+6. Testing
 
 
 
