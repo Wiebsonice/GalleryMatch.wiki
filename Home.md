@@ -7,8 +7,8 @@ and findings for the progression of the datingapp called "GalleryMatch"
 GalleryMatch is a serious dating app for people with a passion for art. The main audience is 35+ years old and want to meet people to date and visit art galleries. It's a project made for a Tech course at the School for applied sciences in Amsterdam.
 
 ### The index of this wiki
-1. Research: comparing different datingsites.
-2. Concepting: why did i pick this concept?
+1. Research: Comparing different datingsites.
+2. Concepting: Why did I pick this concept?
 3. Styling
 4. Jobstories and features
 5. Wireframes
