@@ -18,13 +18,13 @@ We looked at out first impressions, concepts and prizing. This research was used
 * Prices: Between 11 and 19,95 euro's per month.
 
 ### [Zoosk](https://www.zoosk.com/?zpl=nl)
-* Loads of accounts, currently arround 40 million people.
+* Loads of accounts, currently around 40 million people.
 * One of the first online datingsites.
 * Algorithm looks at your interaction on the site and matches accordingly.
 * Prices: Free option but without chat. Coins for premium features or 30 euro's each month.
 
 ### [Pepper](https://www.pepper.nl/)
-* Profile gets checked and verified if its real.
+* Profile gets checked and verified if it's real.
 * You can upload photo's and video's.
 * You can only reply to texts if you're a paid member.
 * Prices: 25 euro's per month or 8,50 per month for a year.
@@ -62,5 +62,11 @@ We looked at out first impressions, concepts and prizing. This research was used
 * Pricing: 40 euro's each month
 
 ### [Alleenstaandevaders.nl](https://www.alleenstaande-vaders.nl/)
-* They ask for really detailled information about you, for example the lenght of your hair.
+* They ask for really detailled information about you, for example the length of your hair.
 * Pricing: 10 euro's per month
+
+
+***
+
+## Verdict
+A lot of research was done about the prices of dating sites, which i found not very usefull. Its not about the price, its about how the site functions. 
