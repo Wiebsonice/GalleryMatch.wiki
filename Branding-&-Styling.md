@@ -35,3 +35,8 @@ After one of the first courses we had to come up with some first wireframe draft
 ## First feel of the styling combined.  
 What would the app look like if i'd combine the styleguide, logo and wireframes together? To visualise the feel for myself i've made the profile page in design as a quick reminder on how the app should look like. **This is also an early draft**  
 ![First look and feel of the app](https://github.com/Wiebsonice/GalleryMatch/blob/master/wiki-assets/feel.png)
+  
+  
+  
+### So that's it. The branding of GalleryMatch!
+Please see other pages in the wiki for more info and research of the GalleryMatch Dating website!
