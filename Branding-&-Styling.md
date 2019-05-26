@@ -8,7 +8,7 @@ After some small research on multiple dating websites, I got a wider view and un
 Altough these prejudgements where not false, they where not right either.
 
 
-***
+## Conclusion
 
 I basically came to the conclusion that the colors, branding and overall design really relies on the target audience. The prejudgemental views I had prior to the research about the "Love theme" would only apply to dating sites targeted mostly at people around the 20's and early 30's. So i stared to focus more on websites with similar age target groups.
   
