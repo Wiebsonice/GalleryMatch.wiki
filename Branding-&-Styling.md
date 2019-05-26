@@ -18,4 +18,4 @@ So what really defines the dating website branding for my user group? What stood
 ## The Styleguide
 To have a clear overview of the design choices I made for the app i put together a styleguide. In the styleguide I specify all kinds of design characteristics. From colours, to fonts, to CTA's.
 
-
+![](https://github.com/Wiebsonice/GalleryMatch/blob/master/wiki-assets/gallerymatch-styleboard.png)
