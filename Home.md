@@ -13,6 +13,8 @@ GalleryMatch is a serious dating app for people with a passion for art. The main
 4. Jobstories and features
 5. Wireframes
 6. Testing
+7. Text editor
+8. Terminal
 
 
 
