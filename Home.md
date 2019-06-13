@@ -17,5 +17,4 @@ GalleryMatch is a serious dating app for people with a passion for art. The main
 8. [Terminal](https://github.com/Wiebsonice/GalleryMatch/wiki/8.-Terminal)
 9. [GitHub usage](https://github.com/Wiebsonice/GalleryMatch/wiki/9.-Github-usage)
 10. [Linters](https://github.com/Wiebsonice/GalleryMatch/wiki/10.-Linters)
-11. [Looking back](https://github.com/Wiebsonice/GalleryMatch/wiki/11.-Looking-back)
 
